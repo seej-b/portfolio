@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" fill="none">
+  <rect width="800" height="460" fill="#0f0f10"/>
+  <g opacity="0.06" stroke="#a1a1aa" stroke-width="1">
+    <path d="M0 40 H800 M0 80 H800 M0 120 H800 M0 200 H800 M0 280 H800 M0 360 H800"/>
+    <path d="M80 0 V460 M240 0 V460 M400 0 V460 M560 0 V460 M720 0 V460"/>
+  </g>
+  <rect x="40" y="28" width="720" height="404" rx="16" fill="#18181b" stroke="#27272a"/>
+  <rect x="40" y="28" width="720" height="44" rx="16" fill="#09090b" stroke="#27272a"/>
+  <rect x="40" y="56" width="720" height="16" fill="#09090b"/>
+  <circle cx="68" cy="50" r="6" fill="#27272a"/><circle cx="88" cy="50" r="6" fill="#27272a"/><circle cx="108" cy="50" r="6" fill="#27272a"/>
+  <rect x="140" y="42" width="220" height="16" rx="8" fill="#27272a"/>
+  <text x="430" y="53" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b" letter-spacing="2">GOPORTAL — LAUNCHER CORPORATIVO</text>
+
+  <!-- Top bar inside -->
+  <rect x="56" y="88" width="688" height="52" rx="12" fill="#09090b" stroke="#27272a"/>
+  <text x="72" y="108" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="white">Acceso centralizado por rol</text>
+  <text x="72" y="126" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b">Active Directory · GPO · Nginx Reverse Proxy</text>
+  <g transform="translate(520,100)">
+    <rect width="96" height="28" rx="14" fill="#18181b" stroke="#27272a"/>
+    <circle cx="16" cy="14" r="5" fill="#10b981"/>
+    <text x="26" y="18" font-family="JetBrains Mono, monospace" font-size="10" fill="#e4e4e7">SSO Ready</text>
+  </g>
+  <g transform="translate(624,100)">
+    <rect width="104" height="28" rx="14" fill="white"/>
+    <text x="14" y="18" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#09090b">Nginx · :443</text>
+  </g>
+
+  <!-- Cards -->
+  <g transform="translate(56,156)">
+    <rect width="162" height="110" rx="12" fill="#09090b" stroke="#27272a"/>
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="#38bdf8"/>
+    <text x="22" y="34" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800" fill="#09090b">A</text>
+    <text x="16" y="68" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="white">Portal Admin</text>
+    <text x="16" y="82" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b">Rol: Administrador</text>
+    <rect x="16" y="94" width="60" height="6" rx="3" fill="#10b981"/>
+  </g>
+  <g transform="translate(226,156)">
+    <rect width="162" height="110" rx="12" fill="#09090b" stroke="#27272a"/>
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="#18181b" stroke="#27272a"/>
+    <text x="22" y="34" font-family="JetBrains Mono, monospace" font-size="11" fill="#a1a1aa">S</text>
+    <text x="16" y="68" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="white">Soporte IT</text>
+    <text x="16" y="82" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b">Tickets · Diagnóstico</text>
+    <rect x="16" y="94" width="60" height="6" rx="3" fill="#27272a"/>
+  </g>
+  <g transform="translate(396,156)">
+    <rect width="162" height="110" rx="12" fill="#09090b" stroke="#27272a"/>
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="#18181b" stroke="#27272a"/>
+    <text x="22" y="34" font-family="JetBrains Mono, monospace" font-size="11" fill="#a1a1aa">F</text>
+    <text x="16" y="68" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="white">Finanzas</text>
+    <text x="16" y="82" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b">Reportes · ERP</text>
+    <rect x="16" y="94" width="60" height="6" rx="3" fill="#27272a"/>
+  </g>
+  <g transform="translate(566,156)">
+    <rect width="178" height="110" rx="12" fill="#38bdf8"/>
+    <text x="16" y="30" font-family="JetBrains Mono, monospace" font-size="10" fill="#0c4a6e" letter-spacing="1">NUEVO · GPO</text>
+    <text x="16" y="56" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#09090b">Deploy via GPO</text>
+    <text x="16" y="74" font-family="JetBrains Mono, monospace" font-size="10" fill="#0c4a6e">Instalación silenciosa</text>
+    <text x="16" y="90" font-family="JetBrains Mono, monospace" font-size="10" fill="#0c4a6e">→ /intranet/goportal</text>
+  </g>
+
+  <!-- Bottom infra diagram -->
+  <rect x="56" y="282" width="688" height="96" rx="12" fill="#09090b" stroke="#27272a"/>
+  <text x="72" y="304" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b" letter-spacing="1.5">ARQUITECTURA · ENTERPRISE</text>
+  <g transform="translate(72,318)">
+    <rect width="120" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+    <text x="12" y="14" font-family="JetBrains Mono, monospace" font-size="9" fill="#a1a1aa">CLIENTE</text>
+    <text x="12" y="28" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="white">Windows · AD</text>
+    <text x="136" y="22" font-family="Inter, sans-serif" font-size="14" fill="#52525b">→</text>
+    <g transform="translate(160,0)">
+      <rect width="120" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+      <text x="12" y="14" font-family="JetBrains Mono, monospace" font-size="9" fill="#38bdf8">PROXY</text>
+      <text x="12" y="28" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="white">Nginx :443</text>
+    </g>
+    <text x="296" y="22" font-family="Inter, sans-serif" font-size="14" fill="#52525b">→</text>
+    <g transform="translate(320,0)">
+      <rect width="140" height="36" rx="8" fill="white"/>
+      <text x="12" y="14" font-family="JetBrains Mono, monospace" font-size="9" fill="#52525b">APP</text>
+      <text x="12" y="28" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#09090b">Node · Express</text>
+    </g>
+    <text x="476" y="22" font-family="Inter, sans-serif" font-size="14" fill="#52525b">→</text>
+    <g transform="translate(500,0)">
+      <rect width="120" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+      <text x="12" y="14" font-family="JetBrains Mono, monospace" font-size="9" fill="#a1a1aa">DATA</text>
+      <text x="12" y="28" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="white">SQLite · Docker</text>
+    </g>
+  </g>
+  <text x="400" y="406" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#3f3f46" letter-spacing="2">GOPORTAL — REEMPLAZA CON CAPTURA REAL EN /public/projects/goportal.[png|webp]</text>
+</svg>

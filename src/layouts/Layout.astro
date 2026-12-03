@@ -1,0 +1,123 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Sebastián Jiménez — Desarrollador Full-Stack Junior & Soporte IT",
+  description = "Desarrollador Full-Stack Junior y Soporte IT en Medellín / Itagüí. Estudiante de Tecnología en Desarrollo de Software — Pascual Bravo. Next.js, TypeScript, Node.js, Soporte IT & Infraestructura.",
+} = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? "https://seej-b.github.io");
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Keduin Sebastián Jiménez Bravo" />
+    <meta name="theme-color" content="#09090b" />
+    <link rel="canonical" href={canonicalURL} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:locale" content="es_CO" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="min-h-screen bg-[#09090b] text-zinc-100 antialiased selection:bg-sky-500/20">
+    <slot />
+    <script>
+      // Copy email
+      document.addEventListener('click', async (e) => {
+        const t = e.target as HTMLElement;
+        const btn = t.closest('[data-copy-email]') as HTMLButtonElement | null;
+        if (!btn) return;
+        const email = btn.getAttribute('data-copy-email') || 'sebastianjimenezsadep@gmail.com';
+        try {
+          await navigator.clipboard.writeText(email);
+          const original = btn.innerHTML;
+          btn.innerHTML = '<span class="inline-flex items-center gap-1.5"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Copiado</span>';
+          btn.classList.add('!border-emerald-500/30', '!text-emerald-400');
+          setTimeout(() => {
+            btn.innerHTML = original;
+            btn.classList.remove('!border-emerald-500/30', '!text-emerald-400');
+          }, 1800);
+        } catch {}
+      });
+
+      // Mobile menu
+      const menuBtn = document.getElementById('menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      menuBtn?.addEventListener('click', () => {
+        const isOpen = mobileNav?.classList.contains('hidden');
+        mobileNav?.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+      mobileNav?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        mobileNav.classList.add('hidden');
+        menuBtn?.setAttribute('aria-expanded', 'false');
+      }));
+
+      // Active nav on scroll
+      const sections = ['inicio','proyectos','stack','contacto'];
+      const navLinks = document.querySelectorAll('[data-nav]');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            navLinks.forEach(link => {
+              link.classList.toggle('text-white', link.getAttribute('href') === `#${id}`);
+              link.classList.toggle('text-zinc-400', link.getAttribute('href') !== `#${id}`);
+            });
+          }
+        });
+      }, { rootMargin: '-50% 0px -50% 0px', threshold: 0 });
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) observer.observe(el);
+      });
+
+      // Filter projects
+      const filterBtns = document.querySelectorAll('[data-filter]');
+      const cards = document.querySelectorAll('[data-category]');
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(b => {
+            b.classList.remove('bg-white','text-zinc-900','border-white');
+            b.classList.add('bg-transparent','text-zinc-400','border-zinc-800');
+          });
+          btn.classList.remove('bg-transparent','text-zinc-400','border-zinc-800');
+          btn.classList.add('bg-white','text-zinc-900','border-white');
+          cards.forEach(card => {
+            const cat = card.getAttribute('data-category') || '';
+            const show = filter === 'all' || cat.includes(filter || '');
+            // @ts-ignore
+            card.style.display = show ? '' : 'none';
+            if (show) {
+              card.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 260, easing: 'ease-out' });
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

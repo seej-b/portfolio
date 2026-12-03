@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" fill="none">
+  <rect width="800" height="460" fill="#0f0f10"/>
+  <!-- Grid -->
+  <g opacity="0.06" stroke="#38bdf8" stroke-width="1">
+    <path d="M0 40 H800 M0 80 H800 M0 120 H800 M0 160 H800 M0 200 H800 M0 240 H800 M0 280 H800 M0 320 H800 M0 360 H800 M0 400 H800"/>
+    <path d="M80 0 V460 M160 0 V460 M240 0 V460 M320 0 V460 M400 0 V460 M480 0 V460 M560 0 V460 M640 0 V460 M720 0 V460"/>
+  </g>
+  <!-- Browser mock -->
+  <rect x="40" y="28" width="720" height="404" rx="16" fill="#18181b" stroke="#27272a"/>
+  <rect x="40" y="28" width="720" height="44" rx="16" fill="#09090b" stroke="#27272a"/>
+  <rect x="40" y="56" width="720" height="16" fill="#09090b"/>
+  <circle cx="68" cy="50" r="6" fill="#27272a"/><circle cx="88" cy="50" r="6" fill="#27272a"/><circle cx="108" cy="50" r="6" fill="#27272a"/>
+  <rect x="140" y="42" width="280" height="16" rx="8" fill="#27272a"/>
+  <text x="450" y="53" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b" letter-spacing="2">RICOMBOS.COM — PRODUCTION</text>
+  <!-- Sidebar -->
+  <rect x="56" y="88" width="180" height="320" rx="12" fill="#09090b" stroke="#27272a"/>
+  <rect x="72" y="106" width="96" height="10" rx="5" fill="white"/>
+  <rect x="72" y="126" width="64" height="8" rx="4" fill="#27272a"/>
+  <g opacity="0.9">
+    <rect x="72" y="152" width="148" height="28" rx="8" fill="#38bdf8"/>
+    <text x="82" y="170" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#09090b">Dashboard</text>
+    <rect x="72" y="188" width="148" height="28" rx="8" fill="transparent" stroke="#27272a"/>
+    <text x="82" y="206" font-family="JetBrains Mono, monospace" font-size="10" fill="#a1a1aa">Pedidos · POS</text>
+    <rect x="72" y="224" width="148" height="28" rx="8" fill="transparent" stroke="#27272a"/>
+    <text x="82" y="242" font-family="JetBrains Mono, monospace" font-size="10" fill="#a1a1aa">Inventario</text>
+    <rect x="72" y="260" width="148" height="28" rx="8" fill="transparent" stroke="#27272a"/>
+    <text x="82" y="278" font-family="JetBrains Mono, monospace" font-size="10" fill="#a1a1aa">Agente ESC/POS</text>
+  </g>
+  <!-- Main content -->
+  <rect x="252" y="88" width="492" height="140" rx="12" fill="#09090b" stroke="#27272a"/>
+  <text x="272" y="112" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b" letter-spacing="1.5">RESUMEN · TIEMPO REAL</text>
+  <text x="272" y="138" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="white">E-Commerce + POS</text>
+  <text x="272" y="158" font-family="Inter, sans-serif" font-size="12" fill="#a1a1aa">Paneles por rol · Carrito · Pagos · Impresión térmica Windows</text>
+  <g transform="translate(272,176)">
+    <rect width="74" height="28" rx="14" fill="#18181b" stroke="#27272a"/>
+    <text x="12" y="18" font-family="JetBrains Mono, monospace" font-size="10" fill="#e4e4e7">Next.js</text>
+    <g transform="translate(84,0)">
+      <rect width="84" height="28" rx="14" fill="#18181b" stroke="#27272a"/>
+      <text x="12" y="18" font-family="JetBrains Mono, monospace" font-size="10" fill="#e4e4e7">Supabase</text>
+    </g>
+    <g transform="translate(178,0)">
+      <rect width="92" height="28" rx="14" fill="#38bdf8"/>
+      <text x="12" y="18" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#09090b">En producción</text>
+    </g>
+  </g>
+  <!-- Bottom stats -->
+  <g transform="translate(252,244)">
+    <rect width="158" height="88" rx="12" fill="#09090b" stroke="#27272a"/>
+    <text x="16" y="22" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b">PEDIDOS HOY</text>
+    <text x="16" y="54" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="white">128</text>
+    <text x="16" y="72" font-family="JetBrains Mono, monospace" font-size="10" fill="#10b981">▲ 12% vs ayer</text>
+  </g>
+  <g transform="translate(422,244)">
+    <rect width="158" height="88" rx="12" fill="#09090b" stroke="#27272a"/>
+    <text x="16" y="22" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b">TICKET PROMEDIO</text>
+    <text x="16" y="54" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="white">$42k</text>
+    <text x="16" y="72" font-family="JetBrains Mono, monospace" font-size="10" fill="#a1a1aa">COP · POS + Web</text>
+  </g>
+  <g transform="translate(592,244)">
+    <rect width="152" height="88" rx="12" fill="#38bdf8"/>
+    <text x="16" y="22" font-family="JetBrains Mono, monospace" font-size="10" fill="#0c4a6e" letter-spacing="1">AGENTE TÉRMICO</text>
+    <text x="16" y="46" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#09090b">ESC/POS · Win</text>
+    <text x="16" y="66" font-family="JetBrains Mono, monospace" font-size="10" fill="#0c4a6e">USB · 80mm · Live</text>
+    <circle cx="130" cy="24" r="6" fill="#10b981" stroke="white" stroke-width="2"/>
+  </g>
+  <!-- Footer hint -->
+  <text x="400" y="430" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#3f3f46" letter-spacing="2">CAPTURA REAL PRÓXIMAMENTE — REEMPLAZA /public/projects/ricombos.svg</text>
+</svg>

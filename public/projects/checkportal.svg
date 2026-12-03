@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" fill="none">
+  <rect width="800" height="460" fill="#0f0f10"/>
+  <g opacity="0.06" stroke="#38bdf8" stroke-width="1">
+    <path d="M0 40 H800 M0 80 H800 M0 120 H800 M0 200 H800 M0 280 H800 M0 360 H800"/>
+    <path d="M80 0 V460 M200 0 V460 M400 0 V460 M600 0 V460 M720 0 V460"/>
+  </g>
+  <rect x="40" y="28" width="720" height="404" rx="16" fill="#18181b" stroke="#27272a"/>
+  <rect x="40" y="28" width="720" height="44" rx="16" fill="#09090b" stroke="#27272a"/>
+  <rect x="40" y="56" width="720" height="16" fill="#09090b"/>
+  <circle cx="68" cy="50" r="6" fill="#27272a"/><circle cx="88" cy="50" r="6" fill="#27272a"/><circle cx="108" cy="50" r="6" fill="#10b981"/>
+  <rect x="140" y="42" width="260" height="16" rx="8" fill="#27272a"/>
+  <text x="450" y="53" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b" letter-spacing="2">CHECKPORTAL — DIAGNÓSTICO IT</text>
+
+  <!-- Header stats -->
+  <g transform="translate(56,88)">
+    <rect width="224" height="92" rx="12" fill="#09090b" stroke="#27272a"/>
+    <text x="16" y="22" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b">DIADEMA / MICRÓFONO</text>
+    <text x="16" y="44" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="white">Prueba de audio</text>
+    <rect x="16" y="56" width="192" height="8" rx="4" fill="#27272a"/>
+    <rect x="16" y="56" width="132" height="8" rx="4" fill="#10b981"/>
+    <text x="16" y="80" font-family="JetBrains Mono, monospace" font-size="10" fill="#10b981">● Micrófono OK ·  -24dB</text>
+  </g>
+  <g transform="translate(292,88)">
+    <rect width="224" height="92" rx="12" fill="#09090b" stroke="#27272a"/>
+    <text x="16" y="22" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b">TECLADO — MATRIZ</text>
+    <text x="16" y="44" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="white">82 / 104 teclas</text>
+    <g transform="translate(16,56)">
+      <g fill="#27272a">
+        <rect width="22" height="22" rx="4"/><rect x="26" width="22" height="22" rx="4"/><rect x="52" width="22" height="22" rx="4"/><rect x="78" width="22" height="22" rx="4"/><rect x="104" width="22" height="22" rx="4"/><rect x="130" width="22" height="22" rx="4"/><rect x="156" width="22" height="22" rx="4"/>
+      </g>
+      <g fill="#38bdf8">
+        <rect x="26" width="22" height="22" rx="4"/><rect x="78" width="22" height="22" rx="4"/><rect x="130" width="22" height="22" rx="4"/>
+      </g>
+    </g>
+    <text x="16" y="96" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b">Haz clic para testear</text>
+  </g>
+  <g transform="translate(528,88)">
+    <rect width="216" height="92" rx="12" fill="#38bdf8"/>
+    <text x="16" y="22" font-family="JetBrains Mono, monospace" font-size="10" fill="#0c4a6e">RATÓN — PRECISIÓN</text>
+    <text x="16" y="44" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#09090b">DPI & Botones</text>
+    <g transform="translate(16,54)">
+      <rect width="184" height="24" rx="12" fill="#09090b"/>
+      <circle cx="42" cy="12" r="6" fill="#10b981"/>
+      <circle cx="92" cy="12" r="6" fill="white"/>
+      <circle cx="142" cy="12" r="6" fill="#27272a"/>
+      <text x="52" y="16" font-family="JetBrains Mono, monospace" font-size="9" fill="white">Click test</text>
+    </g>
+  </g>
+
+  <!-- Bottom large -->
+  <rect x="56" y="192" width="688" height="148" rx="12" fill="#09090b" stroke="#27272a"/>
+  <text x="76" y="216" font-family="JetBrains Mono, monospace" font-size="10" fill="#52525b" letter-spacing="1.5">SUITE COMPLETA · NAVEGADOR · SIN INSTALACIÓN</text>
+  <text x="76" y="242" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="white">Diagnóstico en segundos para mesa de ayuda</text>
+  <text x="76" y="266" font-family="Inter, sans-serif" font-size="12" fill="#a1a1aa">React + TypeScript + Express + SQLite + Docker — reporte inmediato para tickets de soporte.</text>
+  <g transform="translate(76,282)">
+    <rect width="78" height="26" rx="13" fill="#18181b" stroke="#27272a"/>
+    <text x="14" y="17" font-family="JetBrains Mono, monospace" font-size="10" fill="#e4e4e7">React</text>
+    <g transform="translate(88,0)">
+      <rect width="92" height="26" rx="13" fill="#18181b" stroke="#27272a"/>
+      <text x="14" y="17" font-family="JetBrains Mono, monospace" font-size="10" fill="#e4e4e7">TypeScript</text>
+    </g>
+    <g transform="translate(190,0)">
+      <rect width="68" height="26" rx="13" fill="#18181b" stroke="#27272a"/>
+      <text x="14" y="17" font-family="JetBrains Mono, monospace" font-size="10" fill="#e4e4e7">Docker</text>
+    </g>
+    <g transform="translate(268,0)">
+      <rect width="84" height="26" rx="13" fill="white"/>
+      <text x="14" y="17" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#09090b">Ver demo →</text>
+    </g>
+  </g>
+
+  <text x="400" y="368" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#3f3f46" letter-spacing="2">CHECKPORTAL — REEMPLAZA CON CAPTURA REAL EN /public/projects/checkportal.[png|webp]</text>
+  <text x="400" y="386" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#52525b">Demo: checkportal-beryl.vercel.app · Código: github.com/seej-b/checkportal</text>
+</svg>
