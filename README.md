@@ -1,122 +1,92 @@
-# Portafolio — Sebastián Jiménez
+**Idioma / Language:** [🇪🇸 Español](README.md) | [🇺🇸 English](README.en.md)
 
-> **Keduin Sebastián Jiménez Bravo** · Desarrollador Full-Stack Junior & Soporte IT  
-> Medellín / Itagüí, Colombia · Estudiante 5.° semestre Tecnología en Desarrollo de Software — I.U. Pascual Bravo (virtual, disponibilidad completa)
+# Portfolio — Sitio web estático con Astro
 
-Portafolio personal minimalista dark, construido con **Astro 7** + **Tailwind CSS 4** (@tailwindcss/vite). Listo para desplegar en **Vercel** y versionado en `https://github.com/seej-b/portfolio`.
+Portafolio web minimalista de alto contraste, construido como sitio estático con **Astro 7** y **Tailwind CSS 4** (`@tailwindcss/vite`). Sin frameworks UI en el cliente, sin SSR. Optimizado para despliegue en **Vercel** y versionado con contenido 100% editable desde archivos `.astro` y un diccionario centralizado.
 
----
+> Repositorio: `seej-b/portfolio` · Branch principal: `main` · Build: `npm run build` → `dist/`
 
-## ✨ Stack del portafolio
+## Características
 
-- **Framework:** [Astro](https://astro.build) 7.x (minimal template, sin framework UI — 100% `.astro` estático)
-- **Estilos:** [Tailwind CSS 4](https://tailwindcss.com) vía `@tailwindcss/vite`
-- **Tipografía:** [Inter](https://fonts.google.com/specimen/Inter) + [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) (Google Fonts)
-- **Despliegue:** Vercel (adaptador estático, sin SSR)
-- **Paleta:** `#09090b` base · `#18181b` tarjetas · `#27272a` bordes · `#38bdf8` acento · `#10b981` estado
+- **Arquitectura estática:** Astro sin adaptador, HTML 100% pre-renderizado, CSS de Tailwind compilado vía Vite.
+- **Selector bilingüe ES / EN en vivo:** Diccionario único en `src/i18n/translations.ts` + toggle `ES | EN` en el header. Cambio instantáneo en el cliente (sin recargar ni duplicar rutas): persiste en `localStorage`, actualiza `document.title`, `html[lang]` y todos los nodos con `data-i18n` / `data-i18n-placeholder`.
+- **Filtrado de proyectos:** Filtro `Todos / Full-Stack / Infraestructura IT` en la sección destacada, implementado con JS vanilla y atributos `data-filter` / `data-category` (sin dependencias).
+- **Modo oscuro de alto contraste:** Paleta `##09090b` base, `#18181b` tarjetas, `#27272a` bordes, acento `#38bdf8` y estado `#10b981`. Tipografía `Inter` + `JetBrains Mono`.
+- **Responsive y accesible:** Layout `max-w-[1120px]`, header con `backdrop-blur`, navegación por anclas con `IntersectionObserver` y `focus-visible` en `#38bdf8`.
 
-## 📁 Estructura
+## Estructura
 
 ```
 portfolio/
 ├─ public/
-│  ├─ cv/
-│  │  └─ CV_Keduin_Sebastian_Jimenez_Bravo.pdf   # ← reemplaza con tu PDF real
-│  ├─ projects/
-│  │  ├─ ricombos.svg          # placeholders — reemplaza con captura .png/.webp
-│  │  ├─ checkportal.svg
-│  │  ├─ goportal.svg
-│  │  └─ officemanager.svg
+│  ├─ cv/CV_Keduin_Sebastian_Jimenez_Bravo.pdf   # se sirve en /cv/...
+│  ├─ projects/*.svg                            # placeholders — reemplazar con .webp/.png reales
 │  └─ favicon.svg
 ├─ src/
 │  ├─ components/
-│  │  ├─ Header.astro          # nav fija (Inicio, Proyectos, Stack, Contacto)
-│  │  ├─ Hero.astro            # presentación + badge disponibilidad + CTAs
-│  │  ├─ Projects.astro        # 4 tarjetas destacadas con filtro
-│  │  ├─ OtherProjects.astro   # grid compacto 4 proyectos
-│  │  ├─ Stack.astro           # 3 columnas (Frontend / Backend / Infra)
-│  │  ├─ Contact.astro         # tarjeta contacto + form mailto
+│  │  ├─ Header.astro        # nav + toggle ES|EN
+│  │  ├─ Hero.astro          # hero minimalista single-column
+│  │  ├─ Projects.astro      # 4 tarjetas con filtros
+│  │  ├─ OtherProjects.astro # grid compacto 4 tarjetas
+│  │  ├─ Stack.astro         # 3 columnas Frontend / Backend / Infra
+│  │  ├─ Contact.astro       # formulario mailto + info
 │  │  └─ Footer.astro
-│  ├─ layouts/
-│  │  └─ Layout.astro          # <head>, fonts, SEO, scripts globales
-│  ├─ pages/
-│  │  └─ index.astro           # composición de secciones
-│  └─ styles/
-│     └─ global.css            # @import tailwind + tokens + resets
-├─ astro.config.mjs           # vite.plugins = [tailwindcss()]
+│  ├─ data/site.ts           # URLs centrales (LinkedIn, GitHub) — editar aquí
+│  ├─ i18n/translations.ts   # diccionario ES/EN — única fuente de textos
+│  ├─ layouts/Layout.astro   # <head>, fonts, script i18n, copy-email, filtros
+│  ├─ pages/index.astro      # composición
+│  └─ styles/global.css      # @import tailwind + tokens
+├─ astro.config.mjs          # vite.plugins = [tailwindcss()]
 └─ package.json
 ```
 
-## 🚀 Desarrollo local
+## Desarrollo local
 
 ```bash
-# Requisitos: Node >= 22.23.4
 npm install
-npm run dev        # http://localhost:4321
-npm run build      # verifica 0 errores
-npm run preview    # previsualiza dist/
+npm run dev      # http://localhost:4321
+npm run build    # verifica 0 errores
+npm run preview  # sirve dist/
 ```
 
-> En este repo el script `astro dev` se recomienda en background (`astro dev --background`). Usa `astro dev stop` / `status` / `logs` para gestionarlo.
+Requiere `node >= 22.23.4`. El script `astro dev` puede correrse en background según `AGENTS.md`.
 
-## 🔧 Cómo actualizar contenido
+## Actualizar contenido
+
+### Textos (ES / EN)
+
+Edita **solo** `src/i18n/translations.ts`. Todas las secciones leen de ahí vía `data-i18n="ruta.clave"` y `data-i18n-placeholder`. El título del navegador (`title`) y `metaDescription` también provienen del diccionario y cambian al alternar idioma.
+
+### Enlaces centrales
+
+Edita `src/data/site.ts`:
+
+```ts
+export const site = {
+  linkedin: "https://www.linkedin.com/in/...", // se refleja en Hero y donde se importe
+  github: "https://github.com/seej-b",
+  email: "...",
+}
+```
 
 ### Hoja de vida (PDF)
 
-1. Exporta tu CV como PDF.
-2. Sobrescribe `public/cv/CV_Keduin_Sebastian_Jimenez_Bravo.pdf` manteniendo el mismo nombre (el botón "Descargar CV" apunta a esa ruta).
-3. Haz `npm run build` para verificar que el link no se rompa.
+Reemplaza `public/cv/CV_Keduin_Sebastian_Jimenez_Bravo.pdf` manteniendo el mismo nombre. El botón `Descargar CV` apunta a `/cv/CV_Keduin_Sebastian_Jimenez_Bravo.pdf`.
 
-### Proyectos destacados
+### Capturas de proyectos
 
-Edita `src/components/Projects.astro`:
+Reemplaza los placeholders `public/projects/{ricombos,checkportal,goportal,officemanager}.svg` con imágenes reales (recomendado `~1600×920` `.webp` <300KB) y actualiza el `src` en `src/components/Projects.astro`. Mantén `alt` descriptivo.
 
-- Cada tarjeta es un `<article data-category="...">`. Categorías válidas: `fullstack`, `infra` (o ambas: `infra fullstack`).
-- Stack: ajusta los `<span>` con clase `rounded-full border border-zinc-800 ...`.
-- Enlaces: `href` de "Visitar Sitio" / "Demo en Vivo" / "Código".
-- Imagen: reemplaza `src="/projects/ricombos.svg"` por `/projects/ricombos.webp` (o .png) y coloca el archivo en `public/projects/`.
+## Despliegue
 
-**Placeholders actuales:** son SVG técnicos limpios (no screenshots). Cuando tengas capturas reales, guárdalas como `public/projects/nombre.webp` (recomendado 1600×920, <300KB) y cambia el `src` en el componente. Mantén el `alt` descriptivo.
+Vercel detecta Astro automáticamente:
 
-### Otros proyectos
+- **Framework Preset:** Astro
+- **Build Command:** `npm run build`
+- **Output Directory:** `dist`
 
-Edita `src/components/OtherProjects.astro` — 4 tarjetas en grid. Cada una con badge, descripción y enlaces opcionales.
+Cada push a `main` redespliega. No requiere adaptador SSR; para endpoints dinámicos añadir `@astrojs/vercel`.
 
-### Stack técnico
+## Stack
 
-Edita `src/components/Stack.astro` — 3 columnas. Para agregar/quitar una tecnología, duplica/elimina un `<span class="rounded-full border border-zinc-800 ...">`.
-
-### Datos de contacto
-
-Busca y reemplaza en todo el proyecto:
-
-- `sebastianjimenezsadep@gmail.com`
-- `+57 3508596964` / `https://wa.me/573508596964`
-- `https://github.com/seej-b`
-
-Los botones "Copiar correo" usan el atributo `data-copy-email` — cambian a "Copiado" vía `navigator.clipboard`.
-
-## 🌐 Despliegue en Vercel
-
-1. Sube el repo a `https://github.com/seej-b/portfolio.git` (rama `main`).
-2. En [vercel.com/new](https://vercel.com/new) importa el repo.
-3. Configuración por defecto (Astro detectado):
-   - **Framework Preset:** Astro
-   - **Build Command:** `npm run build`
-   - **Output Directory:** `dist`
-   - **Install Command:** `npm install`
-4. Deploy. Cada push a `main` redespliega automáticamente.
-
-No se requiere adaptador SSR — el sitio es estático. Si añades endpoints dinámicos, instala `@astrojs/vercel`.
-
-## 📝 Notas de diseño
-
-- Dark minimalista de alto contraste, sin sombras suaves genéricas — bordes sutiles `border-zinc-800`.
-- Tipografía `Inter` para lectura, `JetBrains Mono` para etiquetas técnicas y métricas.
-- Navegación superior fija con `backdrop-blur` y sección activa por `IntersectionObserver`.
-- Filtro de proyectos ("Todos / Full-Stack / Infraestructura IT") es JS vanilla sin dependencias.
-- Accesibilidad: `focus-visible` en acento `#38bdf8`, contraste AA, `prefers-reduced-motion` respetado (solo `scroll-behavior`).
-
----
-
-**Autor:** Keduin Sebastián Jiménez Bravo — [GitHub @seej-b](https://github.com/seej-b) · [sebastianjimenezsadep@gmail.com](mailto:sebastianjimenezsadep@gmail.com)
+Astro 7 · Tailwind CSS 4 · TypeScript · Inter + JetBrains Mono · Vercel

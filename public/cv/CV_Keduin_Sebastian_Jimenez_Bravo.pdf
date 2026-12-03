@@ -12,60 +12,127 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<< /Length 1200 >>
+<< /Length 4078 >>
 stream
 BT
-/F1 18 Tf
-72 720 Td
-(Keduin Sebastian Jimenez Bravo) Tj
-0 -24 Td
-/F1 12 Tf
-(Desarrollador Full-Stack Junior & Soporte IT) Tj
-0 -18 Td
-/F1 10 Tf
-(Medellin / Itagui, Colombia  |  sebastianjimenezsadep@gmail.com  |  +57 3508596964) Tj
-0 -18 Td
-(https://github.com/seej-b) Tj
-0 -30 Td
-/F1 11 Tf
-(PLACEHOLDER - Reemplaza este PDF con tu hoja de vida real.) Tj
+/F1 16 Tf
+72 750 Td
+(KEDUIN SEBASTIAN JIMENEZ BRAVO) Tj
 0 -16 Td
 /F1 9 Tf
-(Instrucciones: exporta tu CV en PDF y guardalo como) Tj
+(Desarrollador de Software Junior & Tecnico de Soporte IT) Tj
+0 -14 Td
+(+57 3508596964 | sebastianjimenezsadep@gmail.com | Medellin) Tj
+0 -9 Td
+(https://www.linkedin.com/in/keduin-sebastian-jimenez-bravo-913583380/ | https://github.com/seej-b) Tj
+0 -9 Td
+0 -10 Td
+/F1 10 Tf
+(PERFIL LABORAL) Tj
 0 -12 Td
-(CV_Keduin_Sebastian_Jimenez_Bravo.pdf en /public/cv/) Tj
-0 -24 Td
-(FORMACION) Tj
+/F1 7 Tf
+(Estudiante de 5to semestre de Tecnologia en Desarrollo de Software con experiencia en soporte) Tj
+0 -9 Td
+(tecnico, administracion de infraestructura IT y desarrollo de aplicaciones web orientadas a la) Tj
+0 -9 Td
+(automatizacion operativa. Domino la gestion integral de incidencias bajo SLA, administracion) Tj
+0 -9 Td
+(de Directorio Activo, redes DNS y entornos Windows/Linux, complementado con el diseno y) Tj
+0 -9 Td
+(despliegue de soluciones full-stack en JavaScript/TypeScript, Node.js, React, Astro y SQL.) Tj
+0 -9 Td
+(Enfocado en construir software funcional, automatizar procesos manuales y resolver incidencias) Tj
+0 -9 Td
+(tecnicas complejas en equipos de desarrollo o infraestructura.) Tj
+0 -9 Td
+0 -10 Td
+/F1 10 Tf
+(EXPERIENCIA LABORAL) Tj
 0 -12 Td
-(5to semestre Tecnologia en Desarrollo de Software - I.U. Pascual Bravo \(virtual\)) Tj
+/F1 7 Tf
+(Sophem BPO SAS \(junio 2026 - noviembre 2026\) - Tecnico de Soporte IT y Desarrollador de Herramientas Internas) Tj
+0 -9 Td
+(- Portal corporativo de acceso centralizado segun rol \(asesores, BackOffice y soporte\) para +100) Tj
+0 -9 Td
+(  usuarios simultaneos con Nginx sobre Linux y Docker.) Tj
+0 -9 Td
+(- Herramientas internas para mapeo visual de puestos, inventario tecnologico y diagnostico de) Tj
+0 -9 Td
+(  perifericos sobre PostgreSQL/SQLite con flujos de desarrollo asistido por IA \(OpenCode\).) Tj
+0 -9 Td
+(- Gestion de incidencias Nivel 1 y 2 en Windows 10/11 y Linux, redes DNS y perifericos bajo SLA.) Tj
+0 -9 Td
+(- Administracion de usuarios y credenciales con Active Directory y Microsoft 365.) Tj
+0 -9 Td
+(- Automatizaciones con Power Automate, Microsoft Planner y flujos asistidos por IA.) Tj
+0 -9 Td
+0 -10 Td
+(Proyectos Independientes / Freelance \(enero 2026 - presente\) - Desarrollador Full-Stack) Tj
+0 -9 Td
+(- Plataforma E-Commerce + POS + domicilios en tiempo real \(TypeScript, Node.js, PostgreSQL/Supabase\)) Tj
+0 -9 Td
+(  con desarrollo asistido por IA \(OpenCode\).) Tj
+0 -9 Td
+(- Agente local Node.js para impresion termica multi-dispositivo y sincronizacion de pedidos.) Tj
+0 -9 Td
+(- Sitios corporativos y portafolios con Astro y Vercel, responsive y SEO.) Tj
+0 -9 Td
+0 -10 Td
+(Colombia Movil S.A. Tigo \(dic 2024 - mayo 2026\) - Practicante Asesor Integral de Servicio) Tj
+0 -9 Td
+(- Gestion integral de PQRS con trazabilidad y cumplimiento de tiempos de respuesta.) Tj
+0 -9 Td
+(- Retencion, fidelizacion y venta cruzada segun diagnostico funcional del usuario.) Tj
+0 -9 Td
+(- Soporte Nivel 1 en moviles y telecomunicaciones con escalamiento preciso a Nivel 2.) Tj
+0 -9 Td
+(- Control de inventario de SIM y dispositivos en punto de atencion.) Tj
+0 -9 Td
+0 -10 Td
+/F1 10 Tf
+(FORMACION ACADEMICA) Tj
 0 -12 Td
-(Disponibilidad completa) Tj
-0 -18 Td
-(PROYECTOS DESTACADOS) Tj
+/F1 7 Tf
+(- Tecnologia en Desarrollo de Software - I.U. Pascual Bravo, en curso.) Tj
+0 -9 Td
+(- Tecnico Laboral Asesor Comercial y de Servicios - CESDE, 2026. Finalizado.) Tj
+0 -9 Td
+(- Tecnico Laboral Auxiliar en Desarrollo de Software - I.U. Pascual Bravo, 2024. Finalizado.) Tj
+0 -9 Td
+(- Bachiller Media Tecnica - I.E. San Antonio de Prado, 2024. Finalizado.) Tj
+0 -9 Td
+0 -10 Td
+/F1 10 Tf
+(COMPETENCIAS TECNICAS) Tj
 0 -12 Td
-(- Ricombos - E-Commerce, POS & Agente ESC/POS \(https://ricombos.com\)) Tj
-0 -12 Td
-(- CheckPortal - Diagnostico de perifericos IT \(checkportal-beryl.vercel.app\)) Tj
-0 -12 Td
-(- GoPortal - Launcher multiportal por rol \(goportal-one.vercel.app\)) Tj
-0 -12 Td
-(- OfficeManager - Gestion visual de puestos e inventario) Tj
-0 -30 Td
-/F1 8 Tf
-(Generado automaticamente como placeholder el 2026-03-12. Reemplazar antes de desplegar.) Tj
+/F1 7 Tf
+(- Lenguajes y Frameworks: JavaScript, TypeScript, Node.js, React, Next.js, Astro, Java, Python, PHP, C#, HTML5, CSS3.) Tj
+0 -9 Td
+(- Bases de Datos: SQL, PostgreSQL, MySQL, SQLite, Supabase.) Tj
+0 -9 Td
+(- Infraestructura, DevOps y Soporte IT: Linux, Windows 10/11, AD, Microsoft 365, DNS, Docker, Nginx, Git/GitHub, Vercel.) Tj
+0 -9 Td
+(- Gestion y Automatizacion: Service Desk / Tickets \(SLA, PQRS\), Power Automate, Planner, Excel, IA / OpenCode.) Tj
+0 -9 Td
+0 -10 Td
+(Idiomas: Espanol \(nativo\) | Ingles \(tecnico\)) Tj
+0 -9 Td
+0 -10 Td
+(Documento generado para portfolio - Reemplazar si se actualiza el CV oficial.) Tj
+0 -9 Td
 ET
 endstream
 endobj
 xref
 0 6
-0000000000 65535 f
-0000000009 00000 n
-0000000058 00000 n
-0000000115 00000 n
-0000000274 00000 n
-0000000351 00000 n
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-1620
+4441
 %%EOF

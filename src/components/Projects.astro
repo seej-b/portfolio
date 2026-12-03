@@ -4,17 +4,19 @@
 <section id="proyectos" class="mx-auto max-w-[1120px] px-6 lg:px-8 pt-12 md:pt-16">
   <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
     <div>
-      <div class="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.14em] text-zinc-500">
-        <span class="h-px w-6 bg-zinc-700"></span>
+      <div data-i18n="featured.eyebrow" class="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.14em] text-zinc-500">
         01 — PROYECTOS DESTACADOS
       </div>
-      <h2 class="mt-3 text-[28px] md:text-[32px] font-bold leading-none tracking-[-0.02em] text-white">Construyo productos que<br /><span class="text-zinc-500">ya están en producción.</span></h2>
+      <h2 class="mt-3 text-[28px] md:text-[32px] font-bold leading-none tracking-[-0.02em] text-white">
+        <span data-i18n="featured.title">Construyo productos que</span><br />
+        <span data-i18n="featured.titleAccent" class="text-zinc-500">ya están en producción.</span>
+      </h2>
     </div>
     <!-- Filters -->
     <div class="flex items-center gap-1.5 rounded-full border border-zinc-800 bg-[#18181b] p-1 self-start md:self-auto">
-      <button data-filter="all" class="rounded-full border border-white bg-white px-4 py-1.5 text-[13px] font-medium text-zinc-900 transition-colors">Todos</button>
-      <button data-filter="fullstack" class="rounded-full border border-zinc-800 bg-transparent px-4 py-1.5 text-[13px] font-medium text-zinc-400 hover:text-zinc-200 transition-colors">Full-Stack</button>
-      <button data-filter="infra" class="rounded-full border border-zinc-800 bg-transparent px-4 py-1.5 text-[13px] font-medium text-zinc-400 hover:text-zinc-200 transition-colors">Infraestructura IT</button>
+      <button data-filter="all" data-i18n="featured.filters.all" class="rounded-full border border-white bg-white px-4 py-1.5 text-[13px] font-medium text-zinc-900 transition-colors">Todos</button>
+      <button data-filter="fullstack" data-i18n="featured.filters.fullstack" class="rounded-full border border-zinc-800 bg-transparent px-4 py-1.5 text-[13px] font-medium text-zinc-400 hover:text-zinc-200 transition-colors">Full-Stack</button>
+      <button data-filter="infra" data-i18n="featured.filters.infra" class="rounded-full border border-zinc-800 bg-transparent px-4 py-1.5 text-[13px] font-medium text-zinc-400 hover:text-zinc-200 transition-colors">Infraestructura IT</button>
     </div>
   </div>
 
@@ -25,17 +27,16 @@
       <div class="relative aspect-[16/9.2] overflow-hidden bg-[#0f0f10] border-b border-zinc-800">
         <img src="/projects/ricombos.svg" alt="Ricombos — E-Commerce, POS & Agente Térmico" class="h-full w-full object-cover" loading="lazy" />
         <div class="absolute left-3 top-3 flex items-center gap-2">
-          <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500 px-2.5 py-1 font-mono text-[10px] font-bold tracking-widest text-white">
-            <span class="h-1.5 w-1.5 rounded-full bg-white animate-pulse"></span>
+          <span data-i18n="projects.ricombos.badgeLive" class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500 px-2.5 py-1 font-mono text-[10px] font-bold tracking-widest text-white">
             EN PRODUCCIÓN
           </span>
-          <span class="rounded-full bg-zinc-900/80 backdrop-blur px-2.5 py-1 font-mono text-[10px] tracking-widest text-zinc-300 border border-zinc-800">E-COMMERCE · POS</span>
+          <span data-i18n="projects.ricombos.badgeCat" class="rounded-full bg-zinc-900/80 backdrop-blur px-2.5 py-1 font-mono text-[10px] tracking-widest text-zinc-300 border border-zinc-800">E-COMMERCE · POS</span>
         </div>
       </div>
       <div class="flex flex-1 flex-col p-6">
-        <h3 class="text-[18px] font-semibold leading-tight tracking-tight text-white">Ricombos — E-Commerce, POS & Agente de Impresión Térmica</h3>
-        <p class="mt-2 text-[13.5px] leading-6 text-zinc-400">
-          Plataforma completa en producción en <span class="text-zinc-200">ricombos.com</span> con paneles por rol, carrito, POS y agente local ESC/POS en Windows para impresión térmica directa.
+        <h3 data-i18n="projects.ricombos.title" class="text-[18px] font-semibold leading-tight tracking-tight text-white">Ricombos — E-Commerce, POS & Agente de Impresión Térmica</h3>
+        <p data-i18n="projects.ricombos.description" class="mt-2 text-[13.5px] leading-6 text-zinc-400">
+          Plataforma completa en producción en ricombos.com con paneles por rol, carrito, POS y agente local ESC/POS en Windows para impresión térmica directa.
         </p>
         <div class="mt-4 flex flex-wrap gap-1.5">
           <span class="rounded-full border border-zinc-800 bg-[#09090b] px-2.5 py-1 font-mono text-[11px] text-zinc-400">Next.js</span>
@@ -46,10 +47,10 @@
         </div>
         <div class="mt-6 flex items-center gap-2">
           <a href="https://ricombos.com" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-[13px] font-semibold text-zinc-900 hover:bg-zinc-100 transition-colors">
-            Visitar Sitio
+            <span data-i18n="projects.ricombos.visit">Visitar Sitio</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           </a>
-          <span class="font-mono text-[11px] tracking-widest text-zinc-600">NEXT.JS · ESC/POS</span>
+          <span data-i18n="projects.ricombos.meta" class="font-mono text-[11px] tracking-widest text-zinc-600">NEXT.JS · ESC/POS</span>
         </div>
       </div>
     </article>
@@ -59,17 +60,17 @@
       <div class="relative aspect-[16/9.2] overflow-hidden bg-[#0f0f10] border-b border-zinc-800">
         <img src="/projects/checkportal.svg" alt="CheckPortal — Suite de Diagnóstico IT" class="h-full w-full object-cover" loading="lazy" />
         <div class="absolute left-3 top-3 flex items-center gap-2">
-          <span class="rounded-full bg-sky-500 px-2.5 py-1 font-mono text-[10px] font-bold tracking-widest text-white">DIAGNÓSTICO IT</span>
-          <span class="rounded-full bg-zinc-900/80 backdrop-blur px-2.5 py-1 font-mono text-[10px] tracking-widest text-zinc-300 border border-zinc-800">TOOLING</span>
+          <span data-i18n="projects.checkportal.badgeCat" class="rounded-full bg-sky-500 px-2.5 py-1 font-mono text-[10px] font-bold tracking-widest text-white">DIAGNÓSTICO IT</span>
+          <span data-i18n="projects.checkportal.badgeTool" class="rounded-full bg-zinc-900/80 backdrop-blur px-2.5 py-1 font-mono text-[10px] tracking-widest text-zinc-300 border border-zinc-800">TOOLING</span>
         </div>
         <div class="absolute right-3 top-3 hidden sm:flex items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900 px-2.5 py-1 font-mono text-[10px] tracking-widest text-zinc-400">
           <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
-          LIVE DEMO
+          <span data-i18n="projects.checkportal.badgeLive">LIVE DEMO</span>
         </div>
       </div>
       <div class="flex flex-1 flex-col p-6">
-        <h3 class="text-[18px] font-semibold leading-tight tracking-tight text-white">CheckPortal — Suite de Diagnóstico de Periféricos IT</h3>
-        <p class="mt-2 text-[13.5px] leading-6 text-zinc-400">
+        <h3 data-i18n="projects.checkportal.title" class="text-[18px] font-semibold leading-tight tracking-tight text-white">CheckPortal — Suite de Diagnóstico de Periféricos IT</h3>
+        <p data-i18n="projects.checkportal.description" class="mt-2 text-[13.5px] leading-6 text-zinc-400">
           Pruebas en navegador de diademas/micrófono, matriz de teclado y ratón. Diseñado para mesas de ayuda y soporte IT con reportes inmediatos.
         </p>
         <div class="mt-4 flex flex-wrap gap-1.5">
@@ -81,12 +82,12 @@
         </div>
         <div class="mt-6 flex flex-wrap items-center gap-2">
           <a href="https://checkportal-beryl.vercel.app" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-[13px] font-semibold text-zinc-900 hover:bg-zinc-100 transition-colors">
-            Demo en Vivo
+            <span data-i18n="projects.checkportal.demo">Demo en Vivo</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           </a>
           <a href="https://github.com/seej-b/checkportal" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900 px-4 py-2 text-[13px] font-medium text-zinc-300 hover:border-zinc-700 hover:text-white transition-colors">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-            Código
+            <span data-i18n="projects.checkportal.code">Código</span>
           </a>
         </div>
       </div>
@@ -97,14 +98,14 @@
       <div class="relative aspect-[16/9.2] overflow-hidden bg-[#0f0f10] border-b border-zinc-800">
         <img src="/projects/goportal.svg" alt="GoPortal — Launcher Multiportal" class="h-full w-full object-cover" loading="lazy" />
         <div class="absolute left-3 top-3 flex items-center gap-2">
-          <span class="rounded-full bg-zinc-100 px-2.5 py-1 font-mono text-[10px] font-bold tracking-widest text-zinc-900">INFRA · SSO</span>
-          <span class="rounded-full bg-zinc-900/80 backdrop-blur px-2.5 py-1 font-mono text-[10px] tracking-widest text-zinc-300 border border-zinc-800">ENTERPRISE</span>
+          <span data-i18n="projects.goportal.badgeSso" class="rounded-full bg-zinc-100 px-2.5 py-1 font-mono text-[10px] font-bold tracking-widest text-zinc-900">INFRA · SSO</span>
+          <span data-i18n="projects.goportal.badgeEnt" class="rounded-full bg-zinc-900/80 backdrop-blur px-2.5 py-1 font-mono text-[10px] tracking-widest text-zinc-300 border border-zinc-800">ENTERPRISE</span>
         </div>
       </div>
       <div class="flex flex-1 flex-col p-6">
-        <h3 class="text-[18px] font-semibold leading-tight tracking-tight text-white">GoPortal — Launcher Multiportal por Rol</h3>
-        <p class="mt-2 text-[13.5px] leading-6 text-zinc-400">
-          Acceso centralizado diseñado para <span class="text-zinc-300">Active Directory</span>, GPO y Nginx como reverse proxy. Unifica portales internos con control por rol.
+        <h3 data-i18n="projects.goportal.title" class="text-[18px] font-semibold leading-tight tracking-tight text-white">GoPortal — Launcher Multiportal por Rol</h3>
+        <p data-i18n="projects.goportal.description" class="mt-2 text-[13.5px] leading-6 text-zinc-400">
+          Acceso centralizado diseñado para Active Directory, GPO y Nginx como reverse proxy. Unifica portales internos con control por rol.
         </p>
         <div class="mt-4 flex flex-wrap gap-1.5">
           <span class="rounded-full border border-zinc-800 bg-[#09090b] px-2.5 py-1 font-mono text-[11px] text-zinc-400">Node.js</span>
@@ -115,12 +116,12 @@
         </div>
         <div class="mt-6 flex flex-wrap items-center gap-2">
           <a href="https://goportal-one.vercel.app" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-[13px] font-semibold text-zinc-900 hover:bg-zinc-100 transition-colors">
-            Demo en Vivo
+            <span data-i18n="projects.goportal.demo">Demo en Vivo</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           </a>
           <a href="https://github.com/seej-b/goportal" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900 px-4 py-2 text-[13px] font-medium text-zinc-300 hover:border-zinc-700 hover:text-white transition-colors">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-            Código
+            <span data-i18n="projects.goportal.code">Código</span>
           </a>
         </div>
       </div>
@@ -131,12 +132,12 @@
       <div class="relative aspect-[16/9.2] overflow-hidden bg-[#0f0f10] border-b border-zinc-800">
         <img src="/projects/officemanager.svg" alt="OfficeManager — Gestión Visual" class="h-full w-full object-cover" loading="lazy" />
         <div class="absolute left-3 top-3 flex items-center gap-2">
-          <span class="rounded-full border border-amber-500/20 bg-amber-500/10 px-2.5 py-1 font-mono text-[10px] font-bold tracking-widest text-amber-400">ARQUITECTURA / CASO TÉCNICO</span>
+          <span data-i18n="projects.officemanager.badge" class="rounded-full border border-amber-500/20 bg-amber-500/10 px-2.5 py-1 font-mono text-[10px] font-bold tracking-widest text-amber-400">ARQUITECTURA / CASO TÉCNICO</span>
         </div>
       </div>
       <div class="flex flex-1 flex-col p-6">
-        <h3 class="text-[18px] font-semibold leading-tight tracking-tight text-white">OfficeManager — Gestión Visual de Puestos e Inventario</h3>
-        <p class="mt-2 text-[13.5px] leading-6 text-zinc-400">
+        <h3 data-i18n="projects.officemanager.title" class="text-[18px] font-semibold leading-tight tracking-tight text-white">OfficeManager — Gestión Visual de Puestos e Inventario</h3>
+        <p data-i18n="projects.officemanager.description" class="mt-2 text-[13.5px] leading-6 text-zinc-400">
           Mapa interactivo de estaciones de trabajo y activos IT. Control visual de asignación de puestos, inventario y estado operativo por área.
         </p>
         <div class="mt-4 flex flex-wrap gap-1.5">
@@ -148,7 +149,7 @@
         <div class="mt-6 flex items-center gap-2">
           <span class="inline-flex items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900 px-4 py-2 text-[13px] font-medium text-zinc-500">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-            Caso técnico — sin demo pública
+            <span data-i18n="projects.officemanager.noDemo">Caso técnico — sin demo pública</span>
           </span>
         </div>
       </div>

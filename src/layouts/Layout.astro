@@ -1,17 +1,14 @@
 ---
 import "../styles/global.css";
+import { translations } from "../i18n/translations";
 
 interface Props {
-  title?: string;
   description?: string;
 }
 
-const {
-  title = "Sebastián Jiménez — Desarrollador Full-Stack Junior & Soporte IT",
-  description = "Desarrollador Full-Stack Junior y Soporte IT en Medellín / Itagüí. Estudiante de Tecnología en Desarrollo de Software — Pascual Bravo. Next.js, TypeScript, Node.js, Soporte IT & Infraestructura.",
-} = Astro.props;
-
+const { description = translations.es.metaDescription } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? "https://seej-b.github.io");
+const defaultTitle = translations.es.title;
 ---
 
 <!doctype html>
@@ -20,21 +17,19 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? "https://seej-b.g
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
-    <title>{title}</title>
+    <title>{defaultTitle}</title>
     <meta name="description" content={description} />
     <meta name="author" content="Keduin Sebastián Jiménez Bravo" />
     <meta name="theme-color" content="#09090b" />
     <link rel="canonical" href={canonicalURL} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={defaultTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:locale" content="es_CO" />
 
-    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -44,6 +39,98 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? "https://seej-b.g
   </head>
   <body class="min-h-screen bg-[#09090b] text-zinc-100 antialiased selection:bg-sky-500/20">
     <slot />
+
+    <script define:vars={{ translations }}>
+      // @ts-nocheck
+      const TRANSLATIONS = translations;
+
+      function getByPath(obj, path) {
+        return path.split('.').reduce((o, k) => o?.[k], obj);
+      }
+
+      function applyLang(lang) {
+        if (!TRANSLATIONS[lang]) lang = 'es';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem('lang', lang); } catch {}
+        document.title = TRANSLATIONS[lang].title;
+        const metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc) metaDesc.setAttribute('content', TRANSLATIONS[lang].metaDescription);
+        const ogTitle = document.querySelector('meta[property="og:title"]');
+        if (ogTitle) ogTitle.setAttribute('content', TRANSLATIONS[lang].title);
+        const ogDesc = document.querySelector('meta[property="og:description"]');
+        if (ogDesc) ogDesc.setAttribute('content', TRANSLATIONS[lang].metaDescription);
+        const ogLocale = document.querySelector('meta[property="og:locale"]');
+        if (ogLocale) ogLocale.setAttribute('content', lang === 'en' ? 'en_US' : 'es_CO');
+
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (!key) return;
+          const val = getByPath(TRANSLATIONS[lang], key);
+          if (typeof val === 'string') {
+            // Preserve inner icons if element has children? We use textContent, but for buttons with icons we keep structure by updating only text nodes
+            // If element has data-i18n-keep, we replace only text span inside
+            const keep = el.getAttribute('data-i18n-keep');
+            if (keep) {
+              const target = el.querySelector('[data-i18n-text]');
+              if (target) target.textContent = val;
+              else el.textContent = val;
+            } else {
+              // For elements that contain only text (no icons) or we want full replace
+              // Check if element has child SVG — then update text node inside
+              const textSpan = el.querySelector('[data-i18n-text]');
+              if (textSpan) textSpan.textContent = val;
+              else el.textContent = val;
+            }
+          }
+        });
+        document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+          const key = el.getAttribute('data-i18n-placeholder');
+          if (!key) return;
+          const val = getByPath(TRANSLATIONS[lang], key);
+          if (typeof val === 'string') el.setAttribute('placeholder', val);
+        });
+
+        document.querySelectorAll('[data-lang]').forEach((btn) => {
+          const isActive = btn.getAttribute('data-lang') === lang;
+          btn.setAttribute('aria-pressed', String(isActive));
+          if (isActive) {
+            btn.classList.add('bg-white','text-zinc-900');
+            btn.classList.remove('text-zinc-500','hover:text-zinc-300');
+          } else {
+            btn.classList.remove('bg-white','text-zinc-900');
+            btn.classList.add('text-zinc-500','hover:text-zinc-300');
+          }
+        });
+        // Dispatch event for other scripts
+        window.dispatchEvent(new CustomEvent('langchange', { detail: { lang } }));
+      }
+
+      function initI18n() {
+        let saved = null;
+        try { saved = localStorage.getItem('lang'); } catch {}
+        let lang = saved === 'en' || saved === 'es' ? saved : 'es';
+        applyLang(lang);
+
+        document.addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-lang]');
+          if (!btn) return;
+          e.preventDefault();
+          const next = btn.getAttribute('data-lang');
+          if (next) applyLang(next);
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initI18n);
+      } else {
+        initI18n();
+      }
+
+      // Expose for copy handler to read current lang
+      window.__applyLang = applyLang;
+      window.__i18n = TRANSLATIONS;
+    </script>
+
     <script>
       // Copy email
       document.addEventListener('click', async (e) => {
@@ -54,7 +141,14 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? "https://seej-b.g
         try {
           await navigator.clipboard.writeText(email);
           const original = btn.innerHTML;
-          btn.innerHTML = '<span class="inline-flex items-center gap-1.5"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Copiado</span>';
+          // Determine current lang for "Copiado" / "Copied"
+          let lang = 'es';
+          try { lang = localStorage.getItem('lang') || 'es'; } catch {}
+          // @ts-ignore
+          const copiedText = (window.__i18n && window.__i18n[lang]?.hero?.copied) || (lang === 'en' ? 'Copied' : 'Copiado');
+          // If button has data-i18n keep structure, preserve icon
+          const icon = btn.querySelector('svg')?.outerHTML || '';
+          btn.innerHTML = icon ? icon + ' ' + copiedText : copiedText;
           btn.classList.add('!border-emerald-500/30', '!text-emerald-400');
           setTimeout(() => {
             btn.innerHTML = original;
@@ -95,7 +189,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? "https://seej-b.g
         if (el) observer.observe(el);
       });
 
-      // Filter projects
+      // Filter projects — text is handled via i18n, but filter logic stays
       const filterBtns = document.querySelectorAll('[data-filter]');
       const cards = document.querySelectorAll('[data-category]');
       filterBtns.forEach(btn => {
