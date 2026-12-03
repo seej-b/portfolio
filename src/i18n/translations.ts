@@ -6,7 +6,10 @@ export const translations = {
   es: {
     title: "Portafolio",
     metaDescription:
-      "Portafolio de Sebastián Jiménez — plataformas web en producción, sistemas POS y herramientas de infraestructura IT. Astro + Tailwind.",
+      "Portafolio de Sebastián Jiménez, plataformas web en producción, sistemas POS y herramientas de infraestructura IT. Astro y Tailwind.",
+    header: {
+      subtitle: "Full-Stack Junior · Soporte IT",
+    },
     nav: {
       home: "Inicio",
       projects: "Proyectos",
@@ -16,9 +19,9 @@ export const translations = {
     },
     hero: {
       eyebrow: "Sebastián Jiménez · Medellín, Colombia",
-      title: "Desarrollador Full-Stack & Soporte IT",
+      title: "Desarrollador Full-Stack Junior & Soporte IT",
       description:
-        "Plataformas web en producción, sistemas POS y herramientas de infraestructura IT — construidas con foco en rendimiento y operación real.",
+        "Plataformas web en producción, sistemas POS y herramientas de infraestructura IT construidas con foco en rendimiento y operación real.",
       viewProjects: "Ver proyectos",
       downloadCV: "Descargar CV",
       github: "GitHub",
@@ -28,7 +31,7 @@ export const translations = {
       email: site.email,
     },
     featured: {
-      eyebrow: "01 — PROYECTOS DESTACADOS",
+      eyebrow: "01. PROYECTOS DESTACADOS",
       title: "Construyo productos que",
       titleAccent: "ya están en producción.",
       filters: {
@@ -39,9 +42,9 @@ export const translations = {
     },
     projects: {
       ricombos: {
-        title: "Ricombos — E-Commerce, POS & Agente de Impresión Térmica",
+        title: "Ricombos: E-Commerce, POS y agente de impresión térmica",
         description:
-          "Plataforma completa en producción en ricombos.com con paneles por rol, carrito, POS y agente local ESC/POS en Windows para impresión térmica directa.",
+          "Plataforma integral de comercio electrónico y punto de venta en producción en ricombos.com. Conecta el catálogo web y el carrito de clientes en tiempo real con los paneles operativos de caja, cocina y domicilios, e incluye un agente local en Windows que automatiza la impresión térmica de comandas.",
         badgeLive: "EN PRODUCCIÓN",
         badgeCat: "E-COMMERCE · POS",
         stack: ["Next.js", "TypeScript", "Node.js", "Supabase", "PostgreSQL"],
@@ -49,9 +52,9 @@ export const translations = {
         meta: "NEXT.JS · ESC/POS",
       },
       checkportal: {
-        title: "CheckPortal — Suite de Diagnóstico de Periféricos IT",
+        title: "CheckPortal: suite de diagnóstico de periféricos IT",
         description:
-          "Pruebas en navegador de diademas/micrófono, matriz de teclado y ratón. Diseñado para mesas de ayuda y soporte IT con reportes inmediatos.",
+          "Suite web de diagnóstico de periféricos IT para mesas de ayuda y soporte técnico. Permite evaluar en tiempo real el funcionamiento de diademas, micrófonos, matriz de teclas y botones de ratón desde el navegador, generando registros auditables del estado de cada dispositivo.",
         badgeCat: "DIAGNÓSTICO IT",
         badgeTool: "TOOLING",
         badgeLive: "LIVE DEMO",
@@ -60,9 +63,9 @@ export const translations = {
         code: "Código",
       },
       goportal: {
-        title: "GoPortal — Launcher Multiportal por Rol",
+        title: "GoPortal: portal centralizado de accesos por rol",
         description:
-          "Acceso centralizado diseñado para Active Directory, GPO y Nginx como reverse proxy. Unifica portales internos con control por rol.",
+          "Portal centralizado de accesos corporativos segmentado por rol de red. Diseñado para integrarse con Active Directory, políticas de grupo GPO y Nginx como proxy inverso para más de 100 usuarios concurrentes, restringiendo cada perfil exclusivamente a sus herramientas asignadas.",
         badgeSso: "INFRA · SSO",
         badgeEnt: "ENTERPRISE",
         stack: ["Node.js", "Express", "SQLite", "Nginx", "Docker"],
@@ -70,21 +73,31 @@ export const translations = {
         code: "Código",
       },
       officemanager: {
-        title: "OfficeManager — Gestión Visual de Puestos e Inventario",
+        title: "OfficeManager: gestión visual de puestos e inventario",
         description:
-          "Mapa interactivo de estaciones de trabajo y activos IT. Control visual de asignación de puestos, inventario y estado operativo por área.",
+          "Sistema de gestión visual de puestos de trabajo e inventario tecnológico. Permite mapear la distribución física de estaciones, asignar equipos por puesto y consultar en tiempo real la disponibilidad y estado operativo de cada área.",
         badge: "ARQUITECTURA / CASO TÉCNICO",
         stack: ["React", "Node.js", "PostgreSQL", "Arquitectura"],
-        noDemo: "Caso técnico — sin demo pública",
+        viewArchitecture: "Ver arquitectura",
+        modalTitle: "OfficeManager: arquitectura del sistema",
+        modalDescription:
+          "Sistema interno para visualizar y operar la distribución física de una sede. Centraliza la gestión de puestos, inventario y disponibilidad por área en una sola interfaz.",
+        modalModules: [
+          "Mapa interactivo de puestos con estados en tiempo real y asignación por colaborador.",
+          "Control de inventario tecnológico asociado a cada puesto y trazabilidad de equipos.",
+          "Roles de consulta para administración, soporte y operación según permisos.",
+        ],
+        modalStackLabel: "Stack",
+        modalClose: "Cerrar",
       },
     },
     other: {
-      eyebrow: "02 — OTROS PROYECTOS & TRAYECTORIA",
+      eyebrow: "02. OTROS PROYECTOS Y TRAYECTORIA",
       purpleink: {
         badge: "2024 · COMERCIAL",
         title: "Purpleink Tattoo",
         description:
-          "Estudio de tatuajes — sitio comercial desplegado en Vercel con Astro. Enfoque visual y performance.",
+          "Sitio comercial en producción desplegado en Vercel con Astro. Desarrollado para un estudio de tatuajes con enfoque visual y performance.",
         tags: ["Astro", "Vercel"],
         footer: "DESPLEGADO · ASTRO",
       },
@@ -92,7 +105,7 @@ export const translations = {
         badge: "LANDING · TURÍSTICA",
         title: "Antioquia Infinita",
         description:
-          "Landing turística responsiva para promoción regional. Diseño limpio y contenido dinámico.",
+          "Landing page estática creada como muestra de diseño web y maquetación responsiva. No es un proyecto comercial. Útil como referencia para promocionar servicios, eventos o productos con diseño limpio y contenido adaptable.",
         tags: ["Netlify", "Responsive"],
         visit: "Visitar",
       },
@@ -100,83 +113,75 @@ export const translations = {
         badge: "LANDING · WEB",
         title: "Infinity Play",
         description:
-          "Landing web moderna con foco en conversión y animaciones sutiles. Desplegada en Netlify.",
+          "Landing page estática creada como muestra de diseño web y maquetación responsiva. No es un proyecto comercial. Sirve como referencia para promocionar servicios, eventos o productos en internet con foco en conversión.",
         tags: ["Netlify", "Landing"],
         visit: "Visitar",
       },
       libroverso: {
-        badge: "2023 — 2024 · ACADÉMICO",
+        badge: "2023 · 2024 · ACADÉMICO",
         pill: "2.° PUESTO",
         title: "Libroverso",
         description:
-          "Proyecto de grado de Media Técnica — plataforma en PHP / MySQL para gestión y promoción de lectura. Ganador del 2.° puesto en muestra técnica institucional.",
+          "Proyecto de grado de Media Técnica. Plataforma en PHP y MySQL para gestión y promoción de lectura. Ganador del segundo puesto en muestra técnica institucional.",
         tags: ["PHP", "MySQL", "Ganador"],
-        footer: "FICHA INFORMATIVA · SIN ENLACE",
+        footer: "FICHA INFORMATIVA, SIN ENLACE",
       },
     },
     stack: {
-      eyebrow: "03 — STACK TÉCNICO",
+      eyebrow: "03. STACK TÉCNICO",
       title: "Tecnologías que uso",
       titleAccent: "a diario.",
       description:
-        "Stack real, sin relleno. Organizado por capas — del navegador a la infraestructura.",
+        "Stack real, sin relleno. Organizado por capas, del navegador a la infraestructura y la automatización.",
       frontend: {
         title: "Frontend",
-        subtitle: "INTERFACES & EXPERIENCIA",
-        focus: "Foco: SSR/SSG, accesibilidad, responsive mobile-first y performance.",
+        subtitle: "INTERFACES Y EXPERIENCIA",
       },
       backend: {
-        title: "Backend & Bases de Datos",
-        subtitle: "LÓGICA & DATOS",
-        focus: "Foco: APIs REST, auth por rol, modelos relacionales y ESC/POS.",
+        title: "Backend y Bases de Datos",
+        subtitle: "LÓGICA Y DATOS",
       },
       infra: {
-        title: "Infraestructura, DevOps & Soporte IT",
-        subtitle: "SISTEMAS & REDES",
-        focus: "Foco: despliegues, reverse proxy, diagnóstico de periféricos y mesa de ayuda.",
+        title: "Infraestructura y Soporte IT",
+        subtitle: "SISTEMAS Y REDES",
+      },
+      automation: {
+        title: "Automatización y Herramientas",
+        subtitle: "GESTIÓN Y AUTOMATIZACIÓN",
       },
     },
     contact: {
-      eyebrow: "04 — CONTACTO",
+      eyebrow: "04. CONTACTO",
       title1: "Hablemos de tu",
       title2: "próximo proyecto.",
       description:
-        "¿Tienes una idea o necesitas automatizar una operación? Cuéntame y vemos cómo llevarla a producción.",
+        "¿Tienes una idea o necesitas automatizar una operación? Conversemos y veamos cómo llevarla a producción.",
+      locationLabel: "UBICACIÓN",
+      location: "Medellín, Colombia",
       emailLabel: "CORREO",
       copy: "Copiar",
       copied: "Copiado",
-      phoneLabel: "TEL / WHATSAPP",
-      githubLabel: "GITHUB",
       sendEmail: "Enviar correo",
       whatsapp: "WhatsApp",
-      cv: "CV PDF",
-      availabilityTitle: "Respuesta rápida",
-      bullets: [
-        "Respuesta en menos de 24h",
-        "Medellín / Itagüí — presencial o remoto",
-        "Enfoque: desarrollo full-stack + soporte / infra IT",
-      ],
-      form: {
-        nameLabel: "NOMBRE",
-        namePlaceholder: "Tu nombre",
-        subjectLabel: "ASUNTO",
-        subjectPlaceholder: "Proyecto / Consulta",
-        messageLabel: "MENSAJE",
-        messagePlaceholder: "Cuéntame sobre tu proyecto...",
-        send: "Enviar mensaje",
-        hint: "Abre tu cliente de correo con el mensaje listo.",
-        response: "RESPUESTA < 24H",
-      },
+      linkedin: "LinkedIn",
+      github: "GitHub",
+      cv: "Descargar CV",
+      response: "RESPUESTA EN MENOS DE 24H",
     },
     footer: {
-      builtWith: "Hecho con Astro + Tailwind",
-      copyright: "· © 2026 · Medellín / Itagüí, Colombia",
+      location: "Medellín, Colombia",
+      github: "GitHub",
+      linkedin: "LinkedIn",
+      email: "Correo",
     },
   },
   en: {
     title: "Portfolio",
     metaDescription:
-      "Portfolio of Sebastián Jiménez — production web platforms, POS systems and IT infrastructure tooling. Built with Astro + Tailwind.",
+      "Portfolio by Sebastián Jiménez, production web platforms, POS systems and IT infrastructure tooling. Built with Astro and Tailwind.",
+    header: {
+      subtitle: "Junior Full-Stack · IT Support",
+    },
     nav: {
       home: "Home",
       projects: "Projects",
@@ -186,9 +191,9 @@ export const translations = {
     },
     hero: {
       eyebrow: "Sebastián Jiménez · Medellín, Colombia",
-      title: "Full-Stack Developer & IT Support",
+      title: "Junior Full-Stack Developer & IT Support",
       description:
-        "Production web platforms, POS systems and IT infrastructure tooling — built for performance and real-world operations.",
+        "Production web platforms, POS systems and IT infrastructure tooling built with focus on performance and real operations.",
       viewProjects: "View projects",
       downloadCV: "Download CV",
       github: "GitHub",
@@ -198,7 +203,7 @@ export const translations = {
       email: site.email,
     },
     featured: {
-      eyebrow: "01 — FEATURED PROJECTS",
+      eyebrow: "01. FEATURED PROJECTS",
       title: "I build products that",
       titleAccent: "are already in production.",
       filters: {
@@ -209,9 +214,9 @@ export const translations = {
     },
     projects: {
       ricombos: {
-        title: "Ricombos — E-Commerce, POS & Thermal Print Agent",
+        title: "Ricombos: E-Commerce, POS and Thermal Print Agent",
         description:
-          "Full platform live at ricombos.com with role-based dashboards, cart, POS and a local Windows ESC/POS agent for direct thermal printing.",
+          "Comprehensive e-commerce and POS platform live at ricombos.com. It connects the web catalog and customer cart in real time with operational panels for cashier, kitchen and delivery, and includes a local Windows agent that automates thermal printing of orders.",
         badgeLive: "IN PRODUCTION",
         badgeCat: "E-COMMERCE · POS",
         stack: ["Next.js", "TypeScript", "Node.js", "Supabase", "PostgreSQL"],
@@ -219,9 +224,9 @@ export const translations = {
         meta: "NEXT.JS · ESC/POS",
       },
       checkportal: {
-        title: "CheckPortal — IT Peripherals Diagnostics Suite",
+        title: "CheckPortal: IT Peripherals Diagnostics Suite",
         description:
-          "In-browser headset/mic, keyboard matrix and mouse tests. Built for help desks and IT support with instant reports.",
+          "Web based diagnostics suite for help desks and IT support. It evaluates in real time headsets, microphones, keyboard matrix and mouse buttons directly in the browser, generating auditable records of each device status.",
         badgeCat: "IT DIAGNOSTICS",
         badgeTool: "TOOLING",
         badgeLive: "LIVE DEMO",
@@ -230,9 +235,9 @@ export const translations = {
         code: "Code",
       },
       goportal: {
-        title: "GoPortal — Role-Based Multi-Portal Launcher",
+        title: "GoPortal: Role Based Access Portal",
         description:
-          "Centralized access designed for Active Directory, GPO and Nginx as reverse proxy. Unifies internal portals with role-based control.",
+          "Centralized access portal segmented by network role. Designed to integrate with Active Directory, Group Policy GPO and Nginx as reverse proxy for more than 100 concurrent users, restricting each profile exclusively to its assigned tools.",
         badgeSso: "INFRA · SSO",
         badgeEnt: "ENTERPRISE",
         stack: ["Node.js", "Express", "SQLite", "Nginx", "Docker"],
@@ -240,21 +245,31 @@ export const translations = {
         code: "Code",
       },
       officemanager: {
-        title: "OfficeManager — Visual Workspace & Inventory Management",
+        title: "OfficeManager: Visual Workspace and Inventory Management",
         description:
-          "Interactive map of workstations and IT assets. Visual control of seat assignment, inventory and operational status by area.",
+          "Visual management system for workstations and IT inventory. It lets you map the physical layout of stations, assign equipment per seat and check in real time the availability and operational status of each area.",
         badge: "ARCHITECTURE / CASE STUDY",
         stack: ["React", "Node.js", "PostgreSQL", "Architecture"],
-        noDemo: "Case study — no public demo",
+        viewArchitecture: "View architecture",
+        modalTitle: "OfficeManager: system architecture",
+        modalDescription:
+          "Internal system to visualize and operate the physical layout of a site. It centralizes seat, inventory and availability management by area in a single interface.",
+        modalModules: [
+          "Interactive seat map with real time status and assignment per collaborator.",
+          "IT inventory control linked to each seat and equipment traceability.",
+          "Query roles for administration, support and operations by permissions.",
+        ],
+        modalStackLabel: "Stack",
+        modalClose: "Close",
       },
     },
     other: {
-      eyebrow: "02 — OTHER PROJECTS & TRACK RECORD",
+      eyebrow: "02. OTHER PROJECTS AND TRACK RECORD",
       purpleink: {
         badge: "2024 · COMMERCIAL",
         title: "Purpleink Tattoo",
         description:
-          "Tattoo studio — commercial site deployed on Vercel with Astro. Visual focus and performance.",
+          "Commercial site live and deployed on Vercel with Astro. Built for a tattoo studio with visual focus and performance.",
         tags: ["Astro", "Vercel"],
         footer: "DEPLOYED · ASTRO",
       },
@@ -262,7 +277,7 @@ export const translations = {
         badge: "LANDING · TRAVEL",
         title: "Antioquia Infinita",
         description:
-          "Responsive travel landing for regional promotion. Clean design and dynamic content.",
+          "Static landing page created as a web design and responsive layout sample. Not a commercial project. Useful as reference to promote services, events or products with clean design and adaptable content.",
         tags: ["Netlify", "Responsive"],
         visit: "Visit",
       },
@@ -270,77 +285,66 @@ export const translations = {
         badge: "LANDING · WEB",
         title: "Infinity Play",
         description:
-          "Modern web landing focused on conversion and subtle animations. Deployed on Netlify.",
+          "Static landing page created as a web design and responsive layout sample. Not a commercial project. Useful as reference to promote services, events or products online with focus on conversion.",
         tags: ["Netlify", "Landing"],
         visit: "Visit",
       },
       libroverso: {
-        badge: "2023 — 2024 · ACADEMIC",
+        badge: "2023 · 2024 · ACADEMIC",
         pill: "2ND PLACE",
         title: "Libroverso",
         description:
-          "High-school capstone — PHP / MySQL platform for reading management and promotion. Awarded 2nd place in institutional tech showcase.",
+          "High school capstone project. Platform built with PHP and MySQL for reading management and promotion. Awarded second place in institutional tech showcase.",
         tags: ["PHP", "MySQL", "Winner"],
-        footer: "INFO CARD · NO LINK",
+        footer: "INFO CARD, NO LINK",
       },
     },
     stack: {
-      eyebrow: "03 — TECH STACK",
+      eyebrow: "03. TECH STACK",
       title: "Technologies I use",
       titleAccent: "daily.",
       description:
-        "Real stack, no filler. Organized by layers — from browser to infrastructure.",
+        "Real stack, no filler. Organized by layers, from browser to infrastructure and automation.",
       frontend: {
         title: "Frontend",
-        subtitle: "INTERFACES & EXPERIENCE",
-        focus: "Focus: SSR/SSG, accessibility, responsive mobile-first and performance.",
+        subtitle: "INTERFACES AND EXPERIENCE",
       },
       backend: {
-        title: "Backend & Databases",
-        subtitle: "LOGIC & DATA",
-        focus: "Focus: REST APIs, role-based auth, relational models and ESC/POS.",
+        title: "Backend and Databases",
+        subtitle: "LOGIC AND DATA",
       },
       infra: {
-        title: "Infrastructure, DevOps & IT Support",
-        subtitle: "SYSTEMS & NETWORKING",
-        focus: "Focus: deployments, reverse proxy, peripherals diagnostics and help desk.",
+        title: "Infrastructure and IT Support",
+        subtitle: "SYSTEMS AND NETWORKING",
+      },
+      automation: {
+        title: "Automation and Tools",
+        subtitle: "MANAGEMENT AND AUTOMATION",
       },
     },
     contact: {
-      eyebrow: "04 — CONTACT",
+      eyebrow: "04. CONTACT",
       title1: "Let's talk about your",
       title2: "next project.",
       description:
-        "Have an idea or need to automate an operation? Tell me about it and let's ship it to production.",
+        "Have an idea or need to automate an operation? Let's talk and see how to ship it to production.",
+      locationLabel: "LOCATION",
+      location: "Medellín, Colombia",
       emailLabel: "EMAIL",
       copy: "Copy",
       copied: "Copied",
-      phoneLabel: "PHONE / WHATSAPP",
-      githubLabel: "GITHUB",
       sendEmail: "Send email",
       whatsapp: "WhatsApp",
-      cv: "CV PDF",
-      availabilityTitle: "Fast response",
-      bullets: [
-        "Response within 24h",
-        "Medellín / Itagüí — on-site or remote",
-        "Focus: full-stack development + IT support / infra",
-      ],
-      form: {
-        nameLabel: "NAME",
-        namePlaceholder: "Your name",
-        subjectLabel: "SUBJECT",
-        subjectPlaceholder: "Project / Inquiry",
-        messageLabel: "MESSAGE",
-        messagePlaceholder: "Tell me about your project...",
-        send: "Send message",
-        hint: "Opens your email client with the message ready.",
-        response: "RESPONSE < 24H",
-      },
+      linkedin: "LinkedIn",
+      github: "GitHub",
+      cv: "Download CV",
+      response: "RESPONSE WITHIN 24H",
     },
     footer: {
-      builtWith: "Built with Astro + Tailwind",
-      copyright: "· © 2026 · Medellín / Itagüí, Colombia",
+      location: "Medellín, Colombia",
+      github: "GitHub",
+      linkedin: "LinkedIn",
+      email: "Email",
     },
   },
 } as const;

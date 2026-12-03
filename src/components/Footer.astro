@@ -8,15 +8,13 @@ import { site } from "../data/site";
       <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-white text-[11px] font-black tracking-tighter text-zinc-900">SJ</span>
       <span class="text-[13px] leading-none">
         <span class="font-semibold text-white">Sebastián Jiménez</span>
-        <span data-i18n="footer.copyright" class="font-mono text-[11px] tracking-widest text-zinc-500"> · © 2026 · Medellín / Itagüí, Colombia</span>
+        <span class="font-mono text-[11px] tracking-widest text-zinc-500">, <span data-i18n="footer.location">Medellín, Colombia</span></span>
       </span>
     </div>
     <div class="flex items-center gap-4 font-mono text-[11px] tracking-widest text-zinc-500">
-      <span data-i18n="footer.builtWith">Hecho con Astro + Tailwind</span>
-      <span class="hidden sm:inline h-3 w-px bg-zinc-800"></span>
-      <a href={site.github} target="_blank" rel="noreferrer" class="hover:text-zinc-300 transition-colors">GitHub</a>
-      <a href={`mailto:${site.email}`} class="hover:text-zinc-300 transition-colors">Email</a>
-      <a href="/cv/CV_Keduin_Sebastian_Jimenez_Bravo.pdf" download class="hover:text-zinc-300 transition-colors">CV</a>
+      <a href={site.github} target="_blank" rel="noreferrer" data-i18n="footer.github" class="hover:text-zinc-300 transition-colors">GitHub</a>
+      <a href={site.linkedin} target="_blank" rel="noreferrer" data-i18n="footer.linkedin" class="hover:text-zinc-300 transition-colors">LinkedIn</a>
+      <a href={`mailto:${site.email}`} data-i18n="footer.email" class="hover:text-zinc-300 transition-colors">Correo</a>
     </div>
   </div>
 </footer>

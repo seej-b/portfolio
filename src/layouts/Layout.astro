@@ -76,7 +76,7 @@ const defaultTitle = translations.es.title;
               else el.textContent = val;
             } else {
               // For elements that contain only text (no icons) or we want full replace
-              // Check if element has child SVG — then update text node inside
+              // Check if element has child SVG, then update text node inside
               const textSpan = el.querySelector('[data-i18n-text]');
               if (textSpan) textSpan.textContent = val;
               else el.textContent = val;
@@ -189,7 +189,7 @@ const defaultTitle = translations.es.title;
         if (el) observer.observe(el);
       });
 
-      // Filter projects — text is handled via i18n, but filter logic stays
+      // Filter projects: text is handled via i18n, but filter logic stays
       const filterBtns = document.querySelectorAll('[data-filter]');
       const cards = document.querySelectorAll('[data-category]');
       filterBtns.forEach(btn => {
