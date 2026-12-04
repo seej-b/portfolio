@@ -76,11 +76,105 @@
         Proyecto de grado de Media Técnica. Plataforma en PHP y MySQL para gestión y promoción de lectura. Ganador del segundo puesto en muestra técnica institucional.
       </p>
       <div class="mt-3 flex flex-wrap gap-1.5">
+        <span class="rounded-full bg-zinc-900 border border-zinc-800 px-2 py-1 font-mono text-[10px] text-zinc-400">HTML5</span>
+        <span class="rounded-full bg-zinc-900 border border-zinc-800 px-2 py-1 font-mono text-[10px] text-zinc-400">CSS3</span>
+        <span class="rounded-full bg-zinc-900 border border-zinc-800 px-2 py-1 font-mono text-[10px] text-zinc-400">JavaScript</span>
         <span class="rounded-full bg-zinc-900 border border-zinc-800 px-2 py-1 font-mono text-[10px] text-zinc-400">PHP</span>
         <span class="rounded-full bg-zinc-900 border border-zinc-800 px-2 py-1 font-mono text-[10px] text-zinc-400">MySQL</span>
-        <span data-i18n="other.libroverso.tags.2" class="rounded-full bg-amber-500/10 border border-amber-500/20 px-2 py-1 font-mono text-[10px] text-amber-300">Ganador</span>
+        <span class="rounded-full bg-zinc-900 border border-zinc-800 px-2 py-1 font-mono text-[10px] text-zinc-400">XAMPP</span>
       </div>
-      <div data-i18n="other.libroverso.footer" class="mt-4 font-mono text-[11px] tracking-widest text-zinc-600">FICHA INFORMATIVA, SIN ENLACE</div>
+      <div class="mt-4">
+        <button id="open-libroverso-modal" data-i18n="other.libroverso.viewDetails" class="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-[13px] font-semibold text-zinc-900 hover:bg-zinc-100 transition-colors">
+          Ver detalles
+        </button>
+      </div>
+      <div class="mt-3 flex-1"></div>
+      <div data-i18n="other.libroverso.footer" class="font-mono text-[11px] tracking-widest text-zinc-600">FICHA INFORMATIVA, SIN ENLACE</div>
     </article>
   </div>
+
+  <!-- LibroVerso Details Modal -->
+  <div id="libroverso-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4">
+    <div id="libroverso-backdrop" class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+    <div class="relative w-full max-w-[640px] max-h-[90vh] overflow-y-auto rounded-[20px] border border-zinc-800 bg-[#18181b] p-6 md:p-7 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <div data-i18n="other.libroverso.badge" class="inline-flex rounded-full border border-amber-500/20 bg-amber-500/10 px-2.5 py-1 font-mono text-[10px] font-bold tracking-widest text-amber-400">2023 · 2024 · ACADÉMICO</div>
+          <h3 data-i18n="other.libroverso.modalTitle" class="mt-3 text-[18px] font-semibold leading-tight text-white">LibroVerso: detalles técnicos</h3>
+        </div>
+        <button id="close-libroverso-modal" data-i18n="other.libroverso.modalClose" aria-label="Cerrar" class="shrink-0 rounded-full border border-zinc-800 bg-zinc-900 p-2 text-zinc-400 hover:text-white hover:border-zinc-700 transition-colors">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="mt-6 grid gap-4">
+        <div class="rounded-xl border border-zinc-800 bg-[#09090b] p-4">
+          <div data-i18n="other.libroverso.modalContextLabel" class="font-mono text-[11px] tracking-widest text-zinc-500">CONTEXTO</div>
+          <p data-i18n="other.libroverso.modalContextText" class="mt-2 text-[13px] leading-6 text-zinc-400">
+            Sistema web desarrollado en 2024 para automatizar la gestión y préstamo bibliográfico en la Institución Educativa San Antonio de Prado, sede Carlos Betancur, ganador del segundo puesto en la muestra técnica institucional.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-zinc-800 bg-[#09090b] p-4">
+          <div data-i18n="other.libroverso.modalRolesLabel" class="font-mono text-[11px] tracking-widest text-zinc-500">ARQUITECTURA DE ROLES</div>
+          <p data-i18n="other.libroverso.modalRolesText" class="mt-2 text-[13px] leading-6 text-zinc-400">
+            Cinco perfiles con permisos diferenciados para Administrador, Bibliotecario principal, Bibliotecarios de sedes alternas, Auxiliar Administrativo (control de paz y salvos) y Estudiantes o Docentes (reservas remotas, préstamos a 20 días y repositorio digital en PDF).
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-zinc-800 bg-[#09090b] p-4">
+          <div data-i18n="other.libroverso.modalDbLabel" class="font-mono text-[11px] tracking-widest text-zinc-500">BASE DE DATOS Y VALIDACIÓN</div>
+          <p data-i18n="other.libroverso.modalDbText" class="mt-2 text-[13px] leading-6 text-zinc-400">
+            Modelo relacional en MySQL estructurado en tablas de usuarios, libros y préstamos con trazabilidad de estado físico y validación en red local institucional mediante pruebas piloto reales.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-zinc-800 bg-[#09090b] p-4">
+          <div data-i18n="other.libroverso.modalStackLabel" class="font-mono text-[11px] tracking-widest text-zinc-500">TECNOLOGÍAS</div>
+          <div class="mt-2 flex flex-wrap gap-1.5">
+            <span class="rounded-full border border-zinc-800 bg-[#18181b] px-2.5 py-1 font-mono text-[11px] text-zinc-300">HTML5</span>
+            <span class="rounded-full border border-zinc-800 bg-[#18181b] px-2.5 py-1 font-mono text-[11px] text-zinc-300">CSS3</span>
+            <span class="rounded-full border border-zinc-800 bg-[#18181b] px-2.5 py-1 font-mono text-[11px] text-zinc-300">JavaScript</span>
+            <span class="rounded-full border border-zinc-800 bg-[#18181b] px-2.5 py-1 font-mono text-[11px] text-zinc-300">PHP</span>
+            <span class="rounded-full border border-zinc-800 bg-[#18181b] px-2.5 py-1 font-mono text-[11px] text-zinc-300">MySQL</span>
+            <span class="rounded-full border border-zinc-800 bg-[#18181b] px-2.5 py-1 font-mono text-[11px] text-zinc-300">XAMPP</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 flex justify-end">
+        <button id="close-libroverso-modal-2" data-i18n="other.libroverso.modalClose" class="rounded-full bg-white px-5 py-2 text-[13px] font-semibold text-zinc-900 hover:bg-zinc-100 transition-colors">Cerrar</button>
+      </div>
+    </div>
+  </div>
 </section>
+
+<script is:inline>
+  (() => {
+    const modal = document.getElementById('libroverso-modal');
+    const openBtn = document.getElementById('open-libroverso-modal');
+    const closeBtn = document.getElementById('close-libroverso-modal');
+    const closeBtn2 = document.getElementById('close-libroverso-modal-2');
+    const backdrop = document.getElementById('libroverso-backdrop');
+    if (!modal || !openBtn) return;
+    const open = () => {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      closeBtn?.focus();
+    };
+    const close = () => {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+      openBtn.focus();
+    };
+    openBtn.addEventListener('click', open);
+    closeBtn?.addEventListener('click', close);
+    closeBtn2?.addEventListener('click', close);
+    backdrop?.addEventListener('click', close);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) close();
+    });
+  })();
+</script>

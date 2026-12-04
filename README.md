@@ -4,7 +4,7 @@
 
 Portafolio personal de Sebastián Jiménez. Sitio estático y responsive que reúne plataformas web en producción, sistemas POS y herramientas de infraestructura IT.
 
-Sitio desplegado: https://github.com/seej-b/portfolio
+Sitio desplegado: https://portfolio-seven-puce-c6nemgxc8p.vercel.app
 
 ### Proyectos incluidos
 

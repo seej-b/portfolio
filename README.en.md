@@ -4,7 +4,7 @@
 
 Personal portfolio by Sebastián Jiménez. Static and responsive site that showcases production web platforms, POS systems and IT infrastructure tooling.
 
-Live site: https://github.com/seej-b/portfolio
+Live site: https://portfolio-seven-puce-c6nemgxc8p.vercel.app
 
 ### Featured projects
 

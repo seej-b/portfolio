@@ -124,8 +124,21 @@ export const translations = {
         title: "Libroverso",
         description:
           "Proyecto de grado de Media Técnica. Plataforma en PHP y MySQL para gestión y promoción de lectura. Ganador del segundo puesto en muestra técnica institucional.",
-        tags: ["PHP", "MySQL", "Ganador"],
+        tags: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "XAMPP"],
         footer: "FICHA INFORMATIVA, SIN ENLACE",
+        viewDetails: "Ver detalles",
+        modalTitle: "LibroVerso: detalles técnicos",
+        modalClose: "Cerrar",
+        modalContextLabel: "Contexto",
+        modalContextText:
+          "Sistema web desarrollado en 2024 para automatizar la gestión y préstamo bibliográfico en la Institución Educativa San Antonio de Prado, sede Carlos Betancur, ganador del segundo puesto en la muestra técnica institucional.",
+        modalRolesLabel: "Arquitectura de roles",
+        modalRolesText:
+          "Cinco perfiles con permisos diferenciados para Administrador, Bibliotecario principal, Bibliotecarios de sedes alternas, Auxiliar Administrativo (control de paz y salvos) y Estudiantes o Docentes (reservas remotas, préstamos a 20 días y repositorio digital en PDF).",
+        modalDbLabel: "Base de datos y validación",
+        modalDbText:
+          "Modelo relacional en MySQL estructurado en tablas de usuarios, libros y préstamos con trazabilidad de estado físico y validación en red local institucional mediante pruebas piloto reales.",
+        modalStackLabel: "Tecnologías",
       },
     },
     stack: {
@@ -297,8 +310,21 @@ export const translations = {
         title: "Libroverso",
         description:
           "High school capstone project. Platform built with PHP and MySQL for reading management and promotion. Awarded second place in institutional tech showcase.",
-        tags: ["PHP", "MySQL", "Winner"],
+        tags: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "XAMPP"],
         footer: "INFO CARD, NO LINK",
+        viewDetails: "View details",
+        modalTitle: "LibroVerso: technical details",
+        modalClose: "Close",
+        modalContextLabel: "Context",
+        modalContextText:
+          "Web system developed in 2024 to automate bibliographic management and lending at Institución Educativa San Antonio de Prado, Carlos Betancur campus, awarded second place in the institutional tech showcase.",
+        modalRolesLabel: "Role architecture",
+        modalRolesText:
+          "Five profiles with differentiated permissions for Administrator, Main Librarian, Librarians of alternate campuses, Administrative Assistant (clearance control) and Students or Teachers (remote reservations, 20 day loans and digital repository in PDF).",
+        modalDbLabel: "Database and validation",
+        modalDbText:
+          "Relational model in MySQL structured in users, books and loans tables with physical status traceability and validation on institutional local network through real pilot tests.",
+        modalStackLabel: "Technologies",
       },
     },
     stack: {
