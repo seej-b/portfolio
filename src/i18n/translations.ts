@@ -100,6 +100,7 @@ export const translations = {
           "Sitio comercial en producción desplegado en Vercel con Astro. Desarrollado para un estudio de tatuajes con enfoque visual y performance.",
         tags: ["Astro", "Vercel"],
         footer: "DESPLEGADO · ASTRO",
+        visit: "Visitar sitio",
       },
       antioquia: {
         badge: "LANDING · TURÍSTICA",
@@ -272,6 +273,7 @@ export const translations = {
           "Commercial site live and deployed on Vercel with Astro. Built for a tattoo studio with visual focus and performance.",
         tags: ["Astro", "Vercel"],
         footer: "DEPLOYED · ASTRO",
+        visit: "Visit site",
       },
       antioquia: {
         badge: "LANDING · TRAVEL",
